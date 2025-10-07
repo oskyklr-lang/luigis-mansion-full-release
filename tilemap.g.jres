@@ -1,0 +1,101 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "tile9": {
+        "data": "hwQQABAAAADv7v//7+7//+/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7v//7+7//+/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7u/u7+7v7v//7+7//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile7"
+    },
+    "tile10": {
+        "data": "hwQQABAAAADd3d3d3e3u7t3d3d3d7e7u3d3d3d3t7u7d3d3d3e3u7t3d3d3d7e7u3d3d3d3t7u7d3d3d3e3u7t3d3d3d7e7u3d3d3d3t7u7d3d3d3e3u7t3d3d3d7e7u3d3d3d3t7u7d3d3d3e3u7t3d3d3d7e7u3d3d3d3t7u7d3d3d3e3u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile8"
+    },
+    "tile21": {
+        "data": "hwQQABAAAADd3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile19"
+    },
+    "tile22": {
+        "data": "hwQQABAAAADd5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t1N7u7u7u7u3d1ERERERETd3d3d3d3d3Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile20"
+    },
+    "tile24": {
+        "data": "hwQQABAAAADu7u7u7u7u7t3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile22"
+    },
+    "tile25": {
+        "data": "hwQQABAAAADd3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3u7u7u7u7u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile23"
+    },
+    "tile26": {
+        "data": "hwQQABAAAADu7u7u7u7u7l7l7u7u7u7uXuXu7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7uRERERERERETd3d3d3e3u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile24"
+    },
+    "tile28": {
+        "data": "hwQQABAAAADd3d3d3e3u7kRERERERERE7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7u7l7l7u7u7u7uXuXu7u7u7u7u7u7u7u7u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile26"
+    },
+    "tile29": {
+        "data": "hwQQABAAAADd3d3d3d3d3d3dRERERERE3U3u7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7t3k7u7u7u7u3eTu7u7u7u7d5O7u7u7u7g==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile27"
+    },
+    "tile27": {
+        "data": "hwQQABAAAADd3d3d3d3d3U1ERERERETUTURERERERNRN9P////9P1E30/////0/UTfTf3f/PTNRN9N3d/cxM1E303d3NzEzUTfTd3c3MTNRN9N/dz8xM1E30/////0/UTfT/////T9RN9P////9P1E1ERERERETUTURERERERNTd3d3d3d3d3Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile25"
+    },
+    "tile30": {
+        "data": "hwQQABAAAADd3d3d3d3d3U1ERERERETUTURERERERNRN9P///8xM1E30///PzEzUTfTf3c/MTNRN9N3dzcxM1E303d3NzEzUTfTd3c3MTNRN9N/dz8xM1E30///PzEzUTfT//8/MTNRN9P///8xM1E1ERERERETUTURERERERNTd3d3d3d3d3Q==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile28"
+    },
+    "level2": {
+        "id": "level2",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDA5MDMwZDAzMDMwZDAzMDMwZTAzMDMwZDAzMDMwZDA4MDkwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDgwOTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwODA5MDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTA4MDkwMzAzMDMwMzA3MDEwMTAxMDEwNjAzMDMwMzAzMDgwOTAyMDIwMjA3MDcwMTAxMDEwMTA2MDYwMjAyMDIwODA5MDEwMTA3MDcwMzAzMDMwMzAzMDMwNjA2MDEwMTA4MDkwMTAxMDcwMzAzMDMwMzAzMDMwMzAzMDYwMTAxMDgwOTA1MDUwMzAzMGQwMzBjMDQwMzBkMDMwMzA1MDUwODA5MDUwNTAyMDIwMjAyMGIwYTAyMDIwMjAyMDUwNTA4MDkwNTA1MDEwMTAxMDEwMTAxMDEwMTAxMDEwNTA1MDgwOTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwODA5MDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTA4MDkwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDgwOTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwODA5MDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTA4MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDIyMjIwMjAwMDAyMDIyMjIyMjIyMDAwMDAwMDAyMjIyMDIwMDIwMjIyMjAyMDAyMDAyMDAyMjIyMjIyMjAwMjAwMjIwMjIyMjIyMjIwMjIwMDIyMDIyMjIyMjIyMDIyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "myTiles.tile9",
+            "myTiles.tile10",
+            "myTiles.tile21",
+            "myTiles.tile22",
+            "sprites.dungeon.stairSouth",
+            "sprites.dungeon.stairEast",
+            "sprites.dungeon.stairWest",
+            "myTiles.tile24",
+            "myTiles.tile25",
+            "myTiles.tile26",
+            "myTiles.tile28",
+            "myTiles.tile29",
+            "myTiles.tile27",
+            "myTiles.tile30"
+        ],
+        "displayName": "level2"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
